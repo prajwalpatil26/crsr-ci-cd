@@ -1,14 +1,15 @@
-# CI/CD Tools and Practices Final Project Template
+# CI/CD Tools and Practices Final Project
 
-This repository contains the template to be used for the Final Project for the Coursera course **CI/CD Tools and Practices**.
+![Build Status](https://github.com/prajwalpatil26/crsr-ci-cd/actions/workflows/workflow.yml/badge.svg)
 
-## Usage
+This repository contains the **Hit Counter Service** microservice and its CI/CD automation using **GitHub Actions**, **Tekton**, and **OpenShift Pipelines** for the Coursera course **CI/CD Tools and Practices**.
 
-This repository is to be used as a template to create your own repository in your own GitHub account. No need to Fork it as it has been set up as a Template. This will avoid confusion when making Pull Requests in the future.
+## Project Details
 
-From the GitHub **Code** page, press the green **Use this template** button to create your own repository from this template.
-
-Name your repo: `ci-cd-final-project`.
+- **Project Name:** CI/CD Tools and Practices Final Project — Hit Counter Service
+- **Repository:** [prajwalpatil26/crsr-ci-cd](https://github.com/prajwalpatil26/crsr-ci-cd)
+- **Language / Framework:** Python 3.9, Flask, Nose, Flake8
+- **CI/CD Stack:** GitHub Actions (`.github/workflows/workflow.yml`) and Tekton / OpenShift Pipelines (`.tekton/`)
 
 ## Setup
 
@@ -26,6 +27,8 @@ exit
 
 ## Tasks
 
+- **Continuous Integration (GitHub Actions):** `.github/workflows/workflow.yml` runs dependency installation, `Lint with flake8`, and `Run unit tests with nose` on every push and pull request to `main`.
+- **Continuous Delivery (Tekton / OpenShift Pipelines):** `.tekton/tasks.yml`, `.tekton/pvc.yml`, and `.tekton/pipeline.yml` define the `cleanup` and `nose` tasks and the `cd-pipeline` to lint, test, build with `buildah`, and deploy to OpenShift.
 
 ## License
 
@@ -33,6 +36,4 @@ Licensed under the Apache License. See [LICENSE](/LICENSE)
 
 ## Author
 
-Skills Network
-
-## <h3 align="center"> © IBM Corporation 2023. All rights reserved. <h3/>
+Skills Network / prajwalpatil26
